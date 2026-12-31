@@ -1,0 +1,7 @@
+edge     reset=1 enable=0 a=0 b=0 expected_q=0 observed_q=0
+edge     reset=0 enable=1 a=1 b=1 expected_q=1 observed_q=1
+no edge  reset=1 enable=1 a=1 b=1 expected_q=1 observed_q=1
+edge     reset=1 enable=1 a=1 b=1 expected_q=0 observed_q=0
+edge     reset=0 enable=1 a=1 b=1 expected_q=1 observed_q=1
+edge     reset=0 enable=0 a=1 b=1 expected_q=0 observed_q=0
+result: PASS

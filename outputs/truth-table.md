@@ -1,0 +1,24 @@
+# Truth table
+
+`Q(next)` is the output after the next rising edge of `clk`.
+
+| case_id | reset | enable | input_a | input_b | Q(next) |
+|---|---|---|---|---|---|
+| T01 | 0 | 0 | 0 | 0 | 0 |
+| T02 | 0 | 0 | 0 | 1 | 0 |
+| T03 | 0 | 0 | 1 | 0 | 0 |
+| T04 | 0 | 0 | 1 | 1 | 0 |
+| T05 | 0 | 1 | 0 | 0 | 0 |
+| T06 | 0 | 1 | 0 | 1 | 0 |
+| T07 | 0 | 1 | 1 | 0 | 0 |
+| T08 | 0 | 1 | 1 | 1 | 1 |
+| T09 | 1 | 0 | 0 | 0 | 0 |
+| T10 | 1 | 0 | 0 | 1 | 0 |
+| T11 | 1 | 0 | 1 | 0 | 0 |
+| T12 | 1 | 0 | 1 | 1 | 0 |
+| T13 | 1 | 1 | 0 | 0 | 0 |
+| T14 | 1 | 1 | 0 | 1 | 0 |
+| T15 | 1 | 1 | 1 | 0 | 0 |
+| T16 | 1 | 1 | 1 | 1 | 0 |
+
+Minimised equation: `Q(next) = ~reset & enable & input_a & input_b`

@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,16/16 rows match and all 16 combinations present,16/16 rows match; all combinations present=True,PASS,outputs/evidence/T01_normal.log
+T02,Missing or empty input,REJECTED: line 2: input_a is missing,REJECTED: line 2: input_a is missing,PASS,outputs/evidence/T02_missing.log
+T03,Constraint violation,REJECTED: line 2: enable='2' is not 0 or 1,REJECTED: line 2: enable='2' is not 0 or 1,PASS,outputs/evidence/T03_constraint.log
+T04,Clock and reset timing,Q changes only on a rising edge,Q matched at all 6 steps,PASS,outputs/evidence/T04_clock_reset.log
